@@ -3,12 +3,9 @@ from pathlib import Path
 
 import pandas as pd
 
-BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / 'xgboost_model.pkl'
 
-
-def load_model(path=MODEL_PATH):
-    with open(path, 'rb') as file:
+def load_model():
+    with open('xgboost_model.pkl', 'rb') as file:
         return pickle.load(file)
 
 
