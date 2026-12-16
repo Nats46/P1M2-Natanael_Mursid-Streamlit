@@ -1,5 +1,3 @@
-from pathlib import Path
-
 import matplotlib.pyplot as plt
 import pandas as pd
 import streamlit as st
@@ -7,9 +5,7 @@ import streamlit as st
 
 def run():
     st.title('Obesity Predict Based On Daily Habbit')
-    data = pd.read_csv(
-        Path(__file__).resolve().parent
-        / 'Obesity-Supervised-Machine-Prediction-Modelling-Dataset.csv',
+    data = pd.read_csv('Obesity-Supervised-Machine-Prediction-Modelling-Dataset.csv',
         sep=';',
     )
     st.dataframe(data)
