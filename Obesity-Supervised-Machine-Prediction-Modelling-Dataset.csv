@@ -1,0 +1,353 @@
+gender;age;height;weight;history_of_obesity;high_calorie_food_consumption;daily_vegetable_consumption;main_meal_frequency;snack_consumption_frequency;smoking_habbit;drinking_water_frequency;calorie_consumption_monitoring;alcohol_consumption;excercise_habbit;excercise_frequently;technology_usage_frequency;transportaion_used;BMI;Label
+Perempuan;10;1.32;26;Tidak;Ya;2;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Mobil;14.92;Normal
+Perempuan;10;1.45;36;Tidak;Ya;2;5;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;17.12;Normal
+Laki - laki;18;1.81;60;Tidak;Ya;2;2;Kadang-kadang;Tidak;2;Tidak;Kadang-kadang;Tidak;1 hari;>5 jam;Motor;18.31;Normal
+Laki - laki;18;1.73;84;Tidak;Ya;2;3;Kadang-kadang;Ya;4;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Motor;28.07;Obese
+Laki - laki;18;1.7;80;Tidak;Ya;2;3;Kadang-kadang;Tidak;2;Tidak;Kadang-kadang;Ya;1 hari;>5 jam;Motor;27.68;Obese
+Laki - laki;18;1.81;82;Tidak;Ya;3;3;Kadang-kadang;Tidak;5;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Transportasi publik;25.03;Overweight
+Laki - laki;18;1.65;72;Tidak;Ya;3;4;Kadang-kadang;Tidak;2;Ya;Kadang-kadang;Ya;6 - 7 hari;1 jam;Motor;26.45;Overweight
+Laki - laki;18;1.7;60;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Jalan kaki;20.76;Normal
+Laki - laki;18;1.71;85;Ya;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;29.07;Obese
+Perempuan;18;1.54;40;Tidak;Ya;2;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Jalan kaki;16.87;Normal
+Laki - laki;18;1.78;75;Tidak;Ya;3;3;Sering;Tidak;1;Tidak;Kadang-kadang;Tidak;1 hari;>5 jam;Motor;23.67;Normal
+Laki - laki;18;1.7;53;Tidak;Tidak;2;4;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;18.34;Normal
+Laki - laki;18;1.7;90;Ya;Ya;2;2;Kadang-kadang;Ya;5;Tidak;Sering;Tidak;2 - 3 hari;3 jam;Motor;31.14;Obese
+Perempuan;18;1.5;43;Tidak;Ya;5;5;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;19.11;Normal
+Laki - laki;17;1.69;113;Ya;Ya;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;39.56;Obese
+Perempuan;18;1.55;50;Ya;Ya;1;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Jalan kaki;20.81;Normal
+Perempuan;18;1.57;50;Tidak;Ya;1;2;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;20.28;Normal
+Laki - laki;16;1.62;90;Tidak;Ya;3;3;Sering;Tidak;1;Tidak;Tidak pernah;Ya;1 hari;3 jam;Motor;34.29;Obese
+Perempuan;11;1.59;40.7;Tidak;Ya;1;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;16.1;Normal
+Perempuan;17;1.55;44;Tidak;Ya;1;1;Selalu;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Mobil;18.31;Normal
+Laki - laki;14;1.67;79;Tidak;Tidak;2;3;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;4 - 5 hari;>5 jam;Motor;28.33;Obese
+Perempuan;14;1.54;48;Tidak;Ya;2;4;Sering;Tidak;4;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;20.24;Normal
+Laki - laki;18;1.7;104;Tidak;Ya;1;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Transportasi publik;35.99;Obese
+Perempuan;18;1.68;71;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;25.16;Overweight
+Perempuan;18;1.55;43;Tidak;Ya;1;2;Sering;Tidak;2;Tidak;Kadang-kadang;Tidak;1 hari;>5 jam;Transportasi publik;17.9;Normal
+Perempuan;18;1.57;68;Ya;Ya;1;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;3 jam;Mobil;27.59;Obese
+Perempuan;18;1.6;54;Tidak;Tidak;1;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Transportasi publik;21.09;Normal
+Laki - laki;18;1.75;62;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;4 jam;Transportasi publik;20.24;Normal
+Perempuan;18;1.57;44;Tidak;Ya;2;1;Kadang-kadang;Ya;1;Tidak;Sering;Tidak;1 hari;>5 jam;Motor;17.85;Normal
+Perempuan;18;1.5;46;Tidak;Ya;1;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Transportasi publik;20.44;Normal
+Perempuan;17;1.55;53;Tidak;Tidak;1;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;22.06;Normal
+Laki - laki;18;1.78;68;Tidak;Ya;1;3;Sering;Tidak;3;Ya;Kadang-kadang;Ya;2 - 3 hari;>5 jam;Transportasi publik;21.46;Normal
+Perempuan;18;1.65;42;Tidak;Tidak;1;2;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Jalan kaki;15.43;Normal
+Laki - laki;17;1.68;85;Ya;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Motor;30.12;Obese
+Laki - laki;18;1.7;68;Tidak;Tidak;1;3;Kadang-kadang;Ya;2;Ya;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;23.53;Normal
+Laki - laki;18;1.68;90;Tidak;Ya;1;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Mobil;31.89;Obese
+Laki - laki;18;1.73;50;Tidak;Tidak;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;16.71;Normal
+Laki - laki;18;1.77;73;Ya;Ya;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;23.3;Normal
+Laki - laki;18;1.7;55;Tidak;Ya;1;1;Kadang-kadang;Ya;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;3 jam;Motor;19.03;Normal
+Perempuan;18;1.59;52;Tidak;Tidak;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Transportasi publik;20.57;Normal
+Perempuan;17;1.58;57;Tidak;Ya;1;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;22.83;Normal
+Perempuan;17;1.6;42;Tidak;Ya;1;3;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;16.41;Normal
+Perempuan;17;1.58;53;Tidak;Ya;1;2;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;21.23;Normal
+Perempuan;17;1.55;60;Tidak;Ya;1;2;Kadang-kadang;Ya;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Sepeda;24.97;Normal
+Perempuan;17;1.53;60;Tidak;Ya;2;3;Sering;Tidak;2;Ya;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;25.63;Overweight
+Perempuan;17;1.58;53;Tidak;Ya;1;4;Kadang-kadang;Ya;2;Tidak;Kadang-kadang;Ya;2 - 3 hari;>5 jam;Transportasi publik;21.23;Normal
+Perempuan;17;1.7;50;Tidak;Ya;1;2;Sering;Tidak;1;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;17.3;Normal
+Perempuan;17;1.6;43;Tidak;Ya;1;3;Selalu;Tidak;2;Tidak;Kadang-kadang;Tidak;1 hari;>5 jam;Mobil;16.8;Normal
+Laki - laki;18;1.75;68;Tidak;Ya;2;2;Tidak pernah;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;22.2;Normal
+Laki - laki;18;1.6;60;Tidak;Ya;1;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;23.44;Normal
+Perempuan;18;1.6;43;Tidak;Tidak;1;1;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Transportasi publik;16.8;Normal
+Perempuan;10;1.36;49;Ya;Tidak;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Mobil;26.49;Overweight
+Laki - laki;14;1.6;56;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Transportasi publik;21.88;Normal
+Laki - laki;11;1.67;56;Tidak;Tidak;3;3;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;20.08;Normal
+Laki - laki;14;1.76;78;Ya;Tidak;3;4;Kadang-kadang;Tidak;5;Tidak;Tidak pernah;Ya;4 - 5 hari;3 jam;Mobil;25.18;Overweight
+Perempuan;14;1.65;55;Tidak;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;20.2;Normal
+Laki - laki;13;1.3;40;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;23.67;Normal
+Laki - laki;13;1.3;40;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Transportasi publik;23.67;Normal
+Perempuan;10;1.2;30;Tidak;Ya;3;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;20.83;Normal
+Perempuan;12;1.3;45;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Sering;Ya;1 hari;>5 jam;Mobil;26.63;Overweight
+Perempuan;12;1.35;45;Ya;Ya;3;2;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Mobil;24.69;Normal
+Perempuan;14;1.52;52;Tidak;Ya;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Mobil;22.51;Normal
+Perempuan;14;1.54;40;Tidak;Tidak;1;2;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;4 - 5 hari;>5 jam;Mobil;16.87;Normal
+Perempuan;14;1.5;39;Tidak;Tidak;2;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;2 - 3 hari;2 jam;Motor;17.33;Normal
+Perempuan;14;1.64;52;Tidak;Tidak;2;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;19.33;Normal
+Laki - laki;14;1.65;85;Ya;Ya;2;2;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;31.22;Obese
+Laki - laki;14;1.68;99;Tidak;Tidak;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Mobil;35.08;Obese
+Perempuan;14;1.55;65;Ya;Ya;1;3;Kadang-kadang;Tidak;2;Ya;Kadang-kadang;Tidak;Tidak pernah;>5 jam;Motor;27.06;Obese
+Perempuan;14;1.56;42;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;17.26;Normal
+Perempuan;15;1.62;50;Tidak;Tidak;3;2;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;19.05;Normal
+Laki - laki;14;1.6;43;Tidak;Ya;2;2;Kadang-kadang;Tidak;5;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;16.8;Normal
+Perempuan;14;1.62;41;Tidak;Ya;2;2;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;2 - 3 hari;3 jam;Motor;15.62;Normal
+Laki - laki;15;1.68;50;Tidak;Ya;1;2;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Sepeda;17.72;Normal
+Perempuan;14;1.58;58;Tidak;Tidak;2;3;Kadang-kadang;Tidak;5;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;23.23;Normal
+Perempuan;14;1.5;41;Tidak;Tidak;3;3;Selalu;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;18.22;Normal
+Perempuan;14;1.6;46;Tidak;Ya;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;17.97;Normal
+Perempuan;14;1.68;50;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Mobil;17.72;Normal
+Perempuan;16;1.63;63;Tidak;Ya;2;2;Sering;Tidak;1;Ya;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Mobil;23.71;Normal
+Perempuan;16;1.6;53;Tidak;Ya;3;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;20.7;Normal
+Perempuan;16;1.64;49;Tidak;Ya;1;3;Selalu;Tidak;4;Ya;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;18.22;Normal
+Perempuan;16;1.52;56;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Mobil;24.24;Normal
+Perempuan;17;1.53;57;Tidak;Tidak;1;2;Kadang-kadang;Tidak;2;Tidak;Kadang-kadang;Ya;2 - 3 hari;>5 jam;Mobil;24.35;Normal
+Perempuan;14;1.45;35;Tidak;Tidak;2;3;Selalu;Tidak;1;Ya;Tidak pernah;Ya;1 hari;1 jam;Mobil;16.65;Normal
+Perempuan;16;1.5;47;Tidak;Ya;1;2;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;20.89;Normal
+Perempuan;10;1.4;33;Tidak;Ya;2;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;1 hari;1 jam;Mobil;16.84;Normal
+Perempuan;10;1.25;28;Tidak;Ya;2;3;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;17.92;Normal
+Perempuan;14;1.62;70;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Jalan kaki;26.67;Overweight
+Laki - laki;15;1.76;84;Ya;Ya;4;4;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;4 - 5 hari;4 jam;Mobil;27.12;Obese
+Laki - laki;18;1.78;67;Ya;Tidak;3;3;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;4 - 5 hari;4 jam;Jalan kaki;21.15;Normal
+Perempuan;18;1.67;53;Tidak;Tidak;2;2;Sering;Tidak;2;Ya;Kadang-kadang;Ya;6 - 7 hari;>5 jam;Jalan kaki;19;Normal
+Laki - laki;18;1.72;75;Tidak;Ya;1;3;Sering;Ya;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Jalan kaki;25.35;Overweight
+Perempuan;17;1.55;53;Tidak;Ya;1;2;Selalu;Tidak;2;Ya;Kadang-kadang;Ya;4 - 5 hari;4 jam;Jalan kaki;22.06;Normal
+Perempuan;17;1.58;52;Tidak;Ya;1;3;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Jalan kaki;20.83;Normal
+Laki - laki;17;1.9;87;Tidak;Ya;2;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;4 jam;Jalan kaki;24.1;Normal
+Perempuan;18;1.67;50;Tidak;Ya;1;1;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;2 jam;Jalan kaki;17.93;Normal
+Perempuan;17;1.56;42;Tidak;Ya;2;3;Selalu;Tidak;1;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Jalan kaki;17.26;Normal
+Perempuan;18;1.65;55;Tidak;Ya;1;2;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Jalan kaki;20.2;Normal
+Laki - laki;17;1.74;68;Tidak;Tidak;2;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;6 - 7 hari;2 jam;Jalan kaki;22.46;Normal
+Perempuan;17;1.5;47;Tidak;Ya;1;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;3 jam;Jalan kaki;20.89;Normal
+Perempuan;16;1.55;58;Tidak;Tidak;2;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Jalan kaki;24.14;Normal
+Perempuan;16;1.7;88;Ya;Ya;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Jalan kaki;30.45;Obese
+Perempuan;16;1.58;58;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Jalan kaki;23.23;Normal
+Perempuan;16;1.58;67;Tidak;Tidak;3;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Jalan kaki;26.84;Overweight
+Perempuan;17;1.58;56;Tidak;Ya;2;3;Kadang-kadang;Tidak;1;Tidak;Kadang-kadang;Ya;1 hari;1 jam;Jalan kaki;22.43;Normal
+Perempuan;17;1.68;60;Tidak;Ya;2;1;Sering;Tidak;1;Ya;Kadang-kadang;Tidak;1 hari;3 jam;Jalan kaki;21.26;Normal
+Perempuan;16;1.6;53;Tidak;Ya;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Jalan kaki;20.7;Normal
+Laki - laki;16;1.62;52.5;Tidak;Ya;2;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Jalan kaki;20;Normal
+Perempuan;16;1.57;45;Tidak;Ya;3;2;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;2 jam;Jalan kaki;18.26;Normal
+Laki - laki;17;1.65;65;Tidak;Tidak;3;3;Tidak pernah;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Jalan kaki;23.88;Normal
+Laki - laki;17;1.67;71;Ya;Ya;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Jalan kaki;25.46;Overweight
+Perempuan;16;1.57;45;Tidak;Ya;3;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Jalan kaki;18.26;Normal
+Perempuan;14;1.6;67;Tidak;Tidak;3;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Mobil;26.17;Overweight
+Laki - laki;15;1.75;65;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Sepeda;21.22;Normal
+Perempuan;13;1.41;40;Tidak;Ya;1;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;20.12;Normal
+Laki - laki;15;1.6;55;Tidak;Ya;3;3;Kadang-kadang;Tidak;2;Ya;Kadang-kadang;Ya;2 - 3 hari;>5 jam;Motor;21.48;Normal
+Laki - laki;15;1.68;50;Tidak;Ya;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Sepeda;17.72;Normal
+Laki - laki;14;1.65;85;Tidak;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;31.22;Obese
+Laki - laki;14;1.7;47.45;Tidak;Tidak;2;1;Sering;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;16.42;Normal
+Laki - laki;14;1.65;53;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;19.47;Normal
+Laki - laki;16;1.55;64;Tidak;Ya;5;5;Kadang-kadang;Tidak;5;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;26.64;Overweight
+Laki - laki;15;1.63;69;Tidak;Ya;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;25.97;Overweight
+Laki - laki;15;1.65;57;Tidak;Tidak;1;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Jalan kaki;20.94;Normal
+Laki - laki;14;1.65;100;Tidak;Ya;1;1;Sering;Tidak;3;Tidak;Kadang-kadang;Ya;1 hari;>5 jam;Mobil;36.73;Obese
+Perempuan;10;1.39;42;Tidak;Ya;1;2;Sering;Tidak;1;Ya;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Mobil;21.74;Normal
+Laki - laki;14;1.63;45;Tidak;Tidak;1;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;16.94;Normal
+Laki - laki;14;1.62;44;Tidak;Ya;1;3;Sering;Tidak;3;Tidak;Kadang-kadang;Ya;2 - 3 hari;3 jam;Motor;16.77;Normal
+Perempuan;14;1.65;70;Ya;Ya;3;3;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Sepeda;25.71;Overweight
+Perempuan;14;1.61;64;Tidak;Ya;3;3;Kadang-kadang;Tidak;1;Tidak;Kadang-kadang;Tidak;1 hari;>5 jam;Motor;24.69;Normal
+Laki - laki;15;1.64;48;Ya;Ya;1;3;Tidak pernah;Tidak;3;Ya;Tidak pernah;Ya;6 - 7 hari;>5 jam;Jalan kaki;17.85;Normal
+Perempuan;14;1.6;63;Tidak;Tidak;2;3;Sering;Tidak;5;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;24.61;Normal
+Perempuan;14;1.5;45;Tidak;Tidak;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;20;Normal
+Perempuan;15;1.55;58;Tidak;Tidak;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Motor;24.14;Normal
+Perempuan;15;1.52;41;Tidak;Tidak;2;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;1 hari;2 jam;Sepeda;17.75;Normal
+Perempuan;15;1.5;37;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Jalan kaki;16.44;Normal
+Perempuan;15;1.6;45;Tidak;Ya;1;2;Selalu;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;17.58;Normal
+Laki - laki;17;1.66;67;Tidak;Tidak;3;3;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Jalan kaki;24.31;Normal
+Laki - laki;16;1.79;61;Tidak;Ya;2;2;Selalu;Tidak;4;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Motor;19.04;Normal
+Perempuan;17;1.55;52;Tidak;Tidak;3;3;Sering;Tidak;1;Ya;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;21.64;Normal
+Perempuan;17;1.63;62;Tidak;Ya;1;2;Selalu;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;23.34;Normal
+Perempuan;17;1.67;53;Tidak;Ya;3;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;2 jam;Motor;19;Normal
+Perempuan;15;1.68;47;Tidak;Tidak;1;1;Selalu;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;4 jam;Motor;16.65;Normal
+Perempuan;17;1.49;65;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;29.28;Obese
+Perempuan;16;1.68;47;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;16.65;Normal
+Laki - laki;17;1.64;42;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;15.62;Normal
+Perempuan;18;1.57;42;Tidak;Ya;3;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;17.04;Normal
+Perempuan;17;1.55;47;Tidak;Tidak;1;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;4 - 5 hari;>5 jam;Motor;19.56;Normal
+Perempuan;17;1.49;64;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;28.83;Obese
+Perempuan;17;1.63;78;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;29.36;Obese
+Laki - laki;17;1.65;42;Tidak;Tidak;1;2;Selalu;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;15.43;Normal
+Perempuan;16;1.58;49;Tidak;Ya;1;1;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;6 - 7 hari;>5 jam;Motor;19.63;Normal
+Perempuan;17;1.57;49;Tidak;Tidak;2;2;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;19.88;Normal
+Perempuan;17;1.6;54;Tidak;Tidak;2;2;Selalu;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;21.09;Normal
+Laki - laki;17;1.67;64;Tidak;Ya;3;2;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;22.95;Normal
+Perempuan;16;1.63;68;Tidak;Tidak;3;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;25.59;Overweight
+Laki - laki;17;1.67;51;Tidak;Tidak;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Motor;18.29;Normal
+Perempuan;11;1.45;38;Tidak;Ya;2;5;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;18.07;Normal
+Laki - laki;10;1.5;51;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;6 - 7 hari;1 jam;Mobil;22.67;Normal
+Perempuan;10;1.3;28;Tidak;Ya;3;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;6 - 7 hari;3 jam;Mobil;16.57;Normal
+Perempuan;10;1.6;30;Tidak;Tidak;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;3 jam;Motor;11.72;Normal
+Perempuan;10;1.45;39;Tidak;Ya;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;3 jam;Mobil;18.55;Normal
+Perempuan;13;1.46;36;Tidak;Tidak;2;4;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Jalan kaki;16.89;Normal
+Laki - laki;14;1.78;63;Ya;Ya;2;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;6 - 7 hari;3 jam;Sepeda;19.88;Normal
+Laki - laki;10;1.35;27;Tidak;Ya;2;3;Sering;Tidak;2;Ya;Tidak pernah;Ya;1 hari;>5 jam;Motor;14.81;Normal
+Perempuan;12;1.45;40.45;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Mobil;19.24;Normal
+Laki - laki;12;1.69;54;Ya;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Mobil;18.91;Normal
+Perempuan;12;1.52;46;Tidak;Tidak;1;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;19.91;Normal
+Perempuan;13;1.71;67;Tidak;Ya;3;3;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;6 - 7 hari;>5 jam;Transportasi publik;22.91;Normal
+Perempuan;13;1.58;58;Tidak;Ya;1;1;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Tidak;Tidak pernah;4 jam;Motor;23.23;Normal
+Laki - laki;13;1.57;32;Tidak;Ya;1;2;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;4 - 5 hari;>5 jam;Motor;12.98;Normal
+Laki - laki;12;1.5;65;Tidak;Ya;3;3;Kadang-kadang;Tidak;5;Ya;Tidak pernah;Ya;1 hari;2 jam;Mobil;28.89;Obese
+Laki - laki;12;1.59;38;Tidak;Tidak;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;15.03;Normal
+Laki - laki;12;1.66;38;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Motor;13.79;Normal
+Laki - laki;12;1.48;33.3;Tidak;Ya;1;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;15.2;Normal
+Laki - laki;12;1.5;34;Tidak;Ya;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;3 jam;Motor;15.11;Normal
+Perempuan;12;1.57;52;Tidak;Ya;2;4;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Motor;21.1;Normal
+Laki - laki;12;1.57;63;Ya;Ya;2;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;4 jam;Mobil;25.56;Overweight
+Laki - laki;12;1.66;50.65;Tidak;Tidak;1;3;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;4 - 5 hari;4 jam;Transportasi publik;18.38;Normal
+Perempuan;12;1.46;35;Tidak;Tidak;3;2;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;16.42;Normal
+Perempuan;12;1.5;36;Tidak;Tidak;2;5;Sering;Tidak;3;Ya;Kadang-kadang;Ya;2 - 3 hari;2 jam;Mobil;16;Normal
+Perempuan;12;1.43;45.5;Tidak;Ya;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Transportasi publik;22.25;Normal
+Laki - laki;12;1.53;85;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;1 jam;Mobil;36.31;Obese
+Laki - laki;12;1.46;42;Tidak;Ya;2;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Tidak;1 hari;4 jam;Motor;19.7;Normal
+Laki - laki;12;1.67;47;Tidak;Ya;3;3;Kadang-kadang;Tidak;3;Ya;Kadang-kadang;Ya;4 - 5 hari;3 jam;Mobil;16.85;Normal
+Laki - laki;12;1.58;60;Tidak;Tidak;2;2;Sering;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;3 jam;Mobil;24.03;Normal
+Perempuan;13;1.5;37;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Transportasi publik;16.44;Normal
+Perempuan;12;1.54;49.7;Tidak;Ya;1;2;Selalu;Tidak;4;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Transportasi publik;20.96;Normal
+Perempuan;12;1.56;42;Tidak;Tidak;2;2;Sering;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;4 jam;Mobil;17.26;Normal
+Laki - laki;12;1.65;60;Tidak;Ya;3;3;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;4 - 5 hari;>5 jam;Mobil;22.04;Normal
+Laki - laki;13;1.64;56;Ya;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;20.82;Normal
+Laki - laki;13;1.63;53;Tidak;Ya;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;6 - 7 hari;4 jam;Mobil;19.95;Normal
+Laki - laki;12;1.43;47;Ya;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;22.98;Normal
+Perempuan;13;1.62;86;Tidak;Tidak;2;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;4 - 5 hari;3 jam;Mobil;32.77;Obese
+Perempuan;12;1.5;49;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;21.78;Normal
+Perempuan;12;1.5;35;Tidak;Ya;1;3;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;6 - 7 hari;>5 jam;Mobil;15.56;Normal
+Laki - laki;12;1.55;50;Tidak;Ya;1;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;4 jam;Motor;20.81;Normal
+Perempuan;14;1.54;42;Tidak;Tidak;2;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;17.71;Normal
+Laki - laki;12;1.51;41;Tidak;Ya;1;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Tidak;1 hari;3 jam;Mobil;17.98;Normal
+Perempuan;12;1.47;44;Tidak;Tidak;2;4;Selalu;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;20.36;Normal
+Laki - laki;12;1.45;45;Ya;Ya;2;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;21.4;Normal
+Laki - laki;14;1.74;59;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;6 - 7 hari;4 jam;Mobil;19.49;Normal
+Laki - laki;12;1.47;36.7;Tidak;Tidak;2;4;Selalu;Tidak;3;Tidak;Kadang-kadang;Ya;4 - 5 hari;>5 jam;Motor;16.98;Normal
+Laki - laki;13;1.7;70;Tidak;Ya;1;1;Sering;Tidak;2;Ya;Tidak pernah;Ya;4 - 5 hari;3 jam;Mobil;24.22;Normal
+Laki - laki;12;1.55;51;Tidak;Ya;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;3 jam;Mobil;21.23;Normal
+Perempuan;14;1.54;43;Tidak;Tidak;2;3;Kadang-kadang;Tidak;1;Ya;Tidak pernah;Ya;4 - 5 hari;3 jam;Motor;18.13;Normal
+Laki - laki;12;1.5;30;Tidak;Tidak;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;13.33;Normal
+Laki - laki;13;1.68;55;Tidak;Tidak;5;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;19.49;Normal
+Perempuan;13;1.52;49;Tidak;Tidak;2;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Tidak;2 - 3 hari;4 jam;Motor;21.21;Normal
+Perempuan;14;1.63;45;Tidak;Ya;2;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;16.94;Normal
+Perempuan;14;1.53;43;Tidak;Tidak;3;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Mobil;18.37;Normal
+Laki - laki;12;1.77;47;Tidak;Tidak;1;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Mobil;15;Normal
+Laki - laki;13;1.57;26;Tidak;Ya;1;2;Sering;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Mobil;10.55;Normal
+Laki - laki;12;1.55;37;Tidak;Tidak;2;3;Kadang-kadang;Tidak;5;Ya;Tidak pernah;Ya;4 - 5 hari;3 jam;Transportasi publik;15.4;Normal
+Laki - laki;13;1.74;80;Tidak;Ya;2;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;26.42;Overweight
+Perempuan;12;1.67;53;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;19;Normal
+Laki - laki;14;1.75;61;Tidak;Ya;3;3;Sering;Tidak;5;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Mobil;19.92;Normal
+Laki - laki;12;1.5;40;Tidak;Tidak;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;17.78;Normal
+Laki - laki;13;1.73;52;Ya;Tidak;2;2;Kadang-kadang;Tidak;2;Tidak;Kadang-kadang;Ya;6 - 7 hari;>5 jam;Mobil;17.37;Normal
+Laki - laki;12;1.54;42.5;Tidak;Ya;4;3;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;4 - 5 hari;3 jam;Mobil;17.92;Normal
+Perempuan;13;1.53;40;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Mobil;17.09;Normal
+Laki - laki;13;1.6;55;Tidak;Tidak;1;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;4 - 5 hari;4 jam;Mobil;21.48;Normal
+Laki - laki;12;1.61;57;Tidak;Ya;3;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Mobil;21.99;Normal
+Perempuan;13;1.51;44;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;19.3;Normal
+Perempuan;12;1.55;40;Tidak;Tidak;1;2;Sering;Tidak;2;Ya;Tidak pernah;Ya;1 hari;4 jam;Jalan kaki;16.65;Normal
+Laki - laki;12;1.62;59;Tidak;Tidak;2;3;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;4 - 5 hari;4 jam;Mobil;22.48;Normal
+Laki - laki;14;1.5;42.5;Tidak;Tidak;1;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;18.89;Normal
+Laki - laki;13;1.63;54;Tidak;Ya;2;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;20.32;Normal
+Laki - laki;13;1.53;43;Tidak;Ya;1;2;Sering;Tidak;2;Ya;Tidak pernah;Ya;1 hari;3 jam;Motor;18.37;Normal
+Laki - laki;12;1.73;57;Tidak;Ya;1;4;Selalu;Tidak;5;Ya;Tidak pernah;Ya;6 - 7 hari;>5 jam;Motor;19.05;Normal
+Laki - laki;14;1.73;54;Tidak;Ya;2;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;2 - 3 hari;1 jam;Mobil;18.04;Normal
+Laki - laki;12;1.6;65;Tidak;Ya;2;3;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;25.39;Overweight
+Laki - laki;13;1.47;39;Tidak;Ya;2;3;Sering;Tidak;2;Ya;Kadang-kadang;Tidak;2 - 3 hari;3 jam;Motor;18.05;Normal
+Laki - laki;12;1.67;65;Tidak;Tidak;5;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;6 - 7 hari;>5 jam;Motor;23.31;Normal
+Perempuan;12;1.66;53;Tidak;Tidak;1;3;Kadang-kadang;Tidak;1;Ya;Tidak pernah;Tidak;2 - 3 hari;3 jam;Transportasi publik;19.23;Normal
+Laki - laki;13;1.5;60;Ya;Tidak;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;26.67;Overweight
+Laki - laki;14;1.64;43;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Kadang-kadang;Tidak;1 hari;3 jam;Mobil;15.99;Normal
+Laki - laki;13;1.3;45;Tidak;Tidak;3;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;1 jam;Mobil;26.63;Overweight
+Perempuan;14;1.54;44;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Tidak;1 hari;1 jam;Motor;18.55;Normal
+Perempuan;13;1.55;57;Tidak;Ya;2;2;Sering;Tidak;3;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;23.73;Normal
+Laki - laki;14;1.67;55;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;6 - 7 hari;3 jam;Mobil;19.72;Normal
+Laki - laki;12;1.57;44;Tidak;Tidak;2;2;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;17.85;Normal
+Perempuan;13;1.6;48;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;18.75;Normal
+Perempuan;12;1.55;49;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;3 jam;Mobil;20.4;Normal
+Laki - laki;14;1.59;58;Tidak;Tidak;3;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Motor;22.94;Normal
+Perempuan;13;1.4;36;Tidak;Tidak;5;4;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Motor;18.37;Normal
+Laki - laki;13;1.65;85;Ya;Ya;2;3;Sering;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;31.22;Obese
+Laki - laki;12;1.49;44;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;19.82;Normal
+Perempuan;14;1.6;55;Tidak;Ya;3;5;Sering;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;21.48;Normal
+Laki - laki;13;1.68;50;Tidak;Ya;2;1;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;17.72;Normal
+Perempuan;14;1.5;66;Ya;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;29.33;Obese
+Laki - laki;13;1.56;68;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;3 jam;Motor;27.94;Obese
+Perempuan;13;1.63;54;Tidak;Tidak;1;2;Sering;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;20.32;Normal
+Perempuan;13;1.55;55;Tidak;Tidak;2;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;6 - 7 hari;3 jam;Mobil;22.89;Normal
+Laki - laki;12;1.6;88;Tidak;Ya;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Mobil;34.38;Obese
+Laki - laki;13;1.6;55;Tidak;Ya;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;3 jam;Transportasi publik;21.48;Normal
+Laki - laki;12;1.62;65;Ya;Ya;1;3;Kadang-kadang;Tidak;5;Tidak;Tidak pernah;Ya;1 hari;3 jam;Motor;24.77;Normal
+Laki - laki;13;1.61;82;Tidak;Ya;2;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Mobil;31.63;Obese
+Laki - laki;13;1.62;61.2;Tidak;Tidak;2;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;23.32;Normal
+Laki - laki;13;1.59;53;Tidak;Ya;2;2;Kadang-kadang;Tidak;3;Tidak;Sering;Tidak;1 hari;>5 jam;Mobil;20.96;Normal
+Laki - laki;13;1.76;76;Tidak;Ya;2;2;Sering;Tidak;4;Tidak;Kadang-kadang;Ya;4 - 5 hari;>5 jam;Motor;24.54;Normal
+Perempuan;12;1.6;39;Tidak;Tidak;3;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;15.23;Normal
+Perempuan;12;1.57;47;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;19.07;Normal
+Laki - laki;13;1.66;65;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Ya;Kadang-kadang;Ya;6 - 7 hari;3 jam;Motor;23.59;Normal
+Laki - laki;13;1.5;50;Tidak;Ya;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;22.22;Normal
+Perempuan;12;1.56;49;Tidak;Tidak;2;2;Sering;Tidak;2;Ya;Tidak pernah;Tidak;2 - 3 hari;3 jam;Mobil;20.13;Normal
+Perempuan;13;1.63;63;Tidak;Tidak;2;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Tidak;1 hari;4 jam;Mobil;23.71;Normal
+Perempuan;13;1.55;75;Tidak;Tidak;3;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;31.22;Obese
+Perempuan;13;1.63;63;Tidak;Ya;3;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;4 jam;Mobil;23.71;Normal
+Perempuan;12;1.6;44;Tidak;Ya;1;1;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;17.19;Normal
+Perempuan;12;1.1;32;Tidak;Tidak;3;2;Sering;Tidak;1;Tidak;Tidak pernah;Ya;1 hari;2 jam;Mobil;26.45;Overweight
+Laki - laki;13;1.5;41;Tidak;Tidak;1;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;4 - 5 hari;3 jam;Motor;18.22;Normal
+Laki - laki;13;1.61;55;Tidak;Tidak;1;1;Kadang-kadang;Tidak;4;Tidak;Kadang-kadang;Tidak;2 - 3 hari;>5 jam;Motor;21.22;Normal
+Perempuan;13;1.48;50;Tidak;Tidak;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Mobil;22.83;Normal
+Perempuan;12;1.55;42;Tidak;Tidak;2;2;Sering;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;17.48;Normal
+Perempuan;13;1.63;60.5;Tidak;Ya;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;4 jam;Motor;22.77;Normal
+Laki - laki;14;1.6;50;Ya;Tidak;1;2;Selalu;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Transportasi publik;19.53;Normal
+Laki - laki;12;1.57;47;Tidak;Ya;2;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Mobil;19.07;Normal
+Laki - laki;13;1.65;78;Tidak;Tidak;1;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;28.65;Obese
+Laki - laki;13;1.61;43;Tidak;Tidak;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;16.59;Normal
+Perempuan;13;1.51;46.6;Tidak;Tidak;1;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Mobil;20.44;Normal
+Laki - laki;13;1.65;45;Tidak;Ya;3;3;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;2 - 3 hari;>5 jam;Jalan kaki;16.53;Normal
+Perempuan;12;1.56;42;Tidak;Ya;3;2;Selalu;Tidak;2;Ya;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Transportasi publik;17.26;Normal
+Laki - laki;13;1.6;60;Tidak;Ya;2;3;Selalu;Tidak;1;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Mobil;23.44;Normal
+Laki - laki;14;1.7;52;Tidak;Ya;2;2;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;Tidak pernah;1 jam;Transportasi publik;17.99;Normal
+Laki - laki;13;1.56;46;Tidak;Ya;5;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;6 - 7 hari;2 jam;Jalan kaki;18.9;Normal
+Laki - laki;12;1.55;35;Tidak;Ya;2;3;Sering;Tidak;3;Tidak;Kadang-kadang;Ya;1 hari;4 jam;Motor;14.57;Normal
+Perempuan;12;1.55;52.6;Tidak;Ya;3;3;Sering;Tidak;3;Ya;Tidak pernah;Tidak;2 - 3 hari;>5 jam;Motor;21.89;Normal
+Perempuan;13;1.54;50;Ya;Ya;2;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Mobil;21.08;Normal
+Laki - laki;14;1.6;76;Tidak;Ya;2;2;Kadang-kadang;Tidak;2;Ya;Kadang-kadang;Ya;2 - 3 hari;2 jam;Mobil;29.69;Obese
+Laki - laki;13;1.47;36;Tidak;Ya;2;4;Sering;Tidak;5;Ya;Tidak pernah;Ya;6 - 7 hari;4 jam;Transportasi publik;16.66;Normal
+Laki - laki;12;1.61;54;Tidak;Ya;1;3;Sering;Tidak;2;Tidak;Kadang-kadang;Tidak;2 - 3 hari;>5 jam;Motor;20.83;Normal
+Perempuan;14;1.5;38;Tidak;Ya;2;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;16.89;Normal
+Laki - laki;12;1.43;41;Tidak;Ya;4;4;Tidak pernah;Tidak;2;Ya;Kadang-kadang;Ya;4 - 5 hari;1 jam;Transportasi publik;20.05;Normal
+Perempuan;13;1.49;44;Tidak;Tidak;3;2;Sering;Tidak;2;Ya;Tidak pernah;Tidak;2 - 3 hari;4 jam;Motor;19.82;Normal
+Laki - laki;13;1.64;55;Tidak;Ya;2;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Mobil;20.45;Normal
+Laki - laki;14;1.56;53;Ya;Tidak;2;1;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;6 - 7 hari;>5 jam;Mobil;21.78;Normal
+Perempuan;13;1.55;45;Tidak;Tidak;2;3;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;18.73;Normal
+Laki - laki;18;1.58;53.25;Tidak;Ya;1;4;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Mobil;21.27;Normal
+Laki - laki;13;1.6;50;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;19.53;Normal
+Perempuan;13;1.45;37;Tidak;Ya;1;1;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;1 jam;Mobil;17.6;Normal
+Perempuan;12;1.44;34;Tidak;Tidak;2;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Mobil;16.4;Normal
+Perempuan;12;1.65;40;Tidak;Tidak;3;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;14.69;Normal
+Laki - laki;13;1.45;34;Tidak;Ya;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;16.17;Normal
+Laki - laki;12;1.65;48;Tidak;Ya;3;4;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;17.63;Normal
+Laki - laki;13;1.55;42;Tidak;Tidak;1;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;4 jam;Mobil;17.48;Normal
+Laki - laki;13;1.62;60;Ya;Ya;2;3;Sering;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Transportasi publik;22.86;Normal
+Laki - laki;13;1.55;42;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;4 - 5 hari;4 jam;Mobil;17.48;Normal
+Perempuan;14;1.56;53.25;Tidak;Ya;1;2;Sering;Tidak;1;Tidak;Tidak pernah;Ya;1 hari;4 jam;Motor;21.88;Normal
+Perempuan;14;1.6;48;Tidak;Tidak;2;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;18.75;Normal
+Perempuan;12;1.39;36.5;Tidak;Tidak;1;2;Selalu;Tidak;3;Tidak;Tidak pernah;Tidak;2 - 3 hari;4 jam;Motor;18.89;Normal
+Perempuan;13;1.54;41;Tidak;Ya;1;3;Selalu;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Motor;17.29;Normal
+Laki - laki;13;1.66;58;Tidak;Ya;2;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;3 jam;Motor;21.05;Normal
+Laki - laki;14;1.64;56.4;Tidak;Ya;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;20.97;Normal
+Laki - laki;12;1.6;45;Tidak;Tidak;2;3;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;17.58;Normal
+Laki - laki;13;1.72;110;Ya;Ya;2;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Mobil;37.18;Obese
+Laki - laki;13;1.59;72;Ya;Ya;1;3;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;28.48;Obese
+Perempuan;12;1.45;40;Tidak;Tidak;1;3;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;19.02;Normal
+Perempuan;13;1.67;46;Tidak;Tidak;1;2;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Jalan kaki;16.49;Normal
+Perempuan;14;1.6;40;Tidak;Ya;1;2;Sering;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Mobil;15.63;Normal
+Laki - laki;12;1.51;38;Tidak;Tidak;5;2;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;1 hari;4 jam;Transportasi publik;16.67;Normal
+Laki - laki;13;1.47;36;Tidak;Ya;2;4;Sering;Tidak;4;Ya;Tidak pernah;Ya;6 - 7 hari;4 jam;Transportasi publik;16.66;Normal
+Laki - laki;13;1.55;50;Tidak;Tidak;2;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;3 jam;Motor;20.81;Normal
+Perempuan;14;1.6;68;Tidak;Ya;2;2;Sering;Tidak;3;Tidak;Kadang-kadang;Ya;4 - 5 hari;>5 jam;Mobil;26.56;Overweight
+Perempuan;13;1.61;48;Tidak;Tidak;1;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;18.52;Normal
+Perempuan;14;1.48;38;Tidak;Tidak;1;3;Selalu;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;17.35;Normal
+Perempuan;14;1.6;43;Tidak;Ya;1;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;>5 jam;Mobil;16.8;Normal
+Perempuan;13;1.53;45;Tidak;Tidak;2;2;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;2 - 3 hari;3 jam;Motor;19.22;Normal
+Perempuan;14;1.57;56;Tidak;Ya;1;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;1 hari;>5 jam;Mobil;22.72;Normal
+Perempuan;14;1.56;54;Tidak;Tidak;1;2;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;4 - 5 hari;>5 jam;Motor;22.19;Normal
+Perempuan;13;1.5;35;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Ya;1 hari;3 jam;Mobil;15.56;Normal
+Laki - laki;13;1.75;50.7;Tidak;Ya;1;2;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Motor;16.56;Normal
+Laki - laki;13;1.67;50;Tidak;Ya;2;3;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;17.93;Normal
+Perempuan;13;1.58;47.5;Tidak;Ya;3;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Mobil;19.03;Normal
+Perempuan;14;1.49;58;Tidak;Tidak;3;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Transportasi publik;26.12;Overweight
+Perempuan;12;1.43;42;Tidak;Ya;3;3;Selalu;Tidak;2;Tidak;Tidak pernah;Ya;6 - 7 hari;>5 jam;Mobil;20.54;Normal
+Perempuan;14;1.54;40;Tidak;Ya;1;3;Sering;Tidak;1;Tidak;Tidak pernah;Tidak;1 hari;3 jam;Transportasi publik;16.87;Normal
+Perempuan;14;1.51;45;Tidak;Tidak;1;3;Kadang-kadang;Tidak;1;Ya;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;19.74;Normal
+Laki - laki;12;1.66;63;Tidak;Ya;1;1;Sering;Tidak;2;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Motor;22.86;Normal
+Laki - laki;13;1.68;65;Ya;Ya;1;3;Kadang-kadang;Tidak;1;Tidak;Tidak pernah;Ya;2 - 3 hari;>5 jam;Mobil;23.03;Normal
+Perempuan;12;1.49;28;Tidak;Ya;1;3;Sering;Tidak;2;Tidak;Sering;Ya;2 - 3 hari;3 jam;Mobil;12.61;Normal
+Perempuan;14;1.51;45;Tidak;Tidak;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;>5 jam;Motor;19.74;Normal
+Laki - laki;13;1.59;72;Ya;Ya;1;3;Sering;Tidak;3;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;28.48;Obese
+Perempuan;13;1.47;41;Tidak;Tidak;3;5;Kadang-kadang;Tidak;4;Ya;Tidak pernah;Ya;Tidak pernah;4 jam;Motor;18.97;Normal
+Perempuan;13;1.5;41;Tidak;Tidak;1;3;Kadang-kadang;Tidak;2;Tidak;Tidak pernah;Tidak;1 hari;4 jam;Mobil;18.22;Normal
+Laki - laki;12;1.5;36;Tidak;Tidak;2;3;Sering;Tidak;2;Tidak;Kadang-kadang;Ya;4 - 5 hari;>5 jam;Mobil;16;Normal
+Perempuan;13;1.51;45;Tidak;Ya;3;2;Selalu;Tidak;2;Tidak;Kadang-kadang;Ya;1 hari;>5 jam;Transportasi publik;19.74;Normal
+Perempuan;14;1.65;61;Ya;Ya;2;1;Sering;Tidak;2;Ya;Kadang-kadang;Ya;1 hari;>5 jam;Mobil;22.41;Normal
+Perempuan;12;1.52;46;Tidak;Tidak;2;3;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;2 - 3 hari;2 jam;Motor;19.91;Normal
+Perempuan;14;1.56;35;Tidak;Tidak;3;3;Kadang-kadang;Tidak;2;Ya;Tidak pernah;Ya;4 - 5 hari;4 jam;Mobil;14.38;Normal
+Perempuan;12;1.6;56;Tidak;Tidak;3;2;Kadang-kadang;Tidak;3;Ya;Tidak pernah;Ya;1 hari;>5 jam;Mobil;21.88;Normal
+Perempuan;12;1.48;49;Tidak;Tidak;3;3;Sering;Tidak;2;Tidak;Tidak pernah;Tidak;Tidak pernah;>5 jam;Motor;22.37;Normal
+Laki - laki;12;1.64;71;Ya;Ya;2;3;Kadang-kadang;Tidak;4;Tidak;Tidak pernah;Ya;4 - 5 hari;4 jam;Motor;26.4;Overweight
+Perempuan;13;1.61;75;Tidak;Tidak;1;3;Kadang-kadang;Tidak;3;Tidak;Tidak pernah;Ya;2 - 3 hari;4 jam;Motor;28.93;Obese
